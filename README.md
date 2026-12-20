@@ -2,8 +2,10 @@
 
 A dot-matrix styled student dashboard for timetable, attendance, marks, study and daily life. It is a single HTML file with no build step and no dependencies. Your data stays in your browser.
 
-<!-- Add a screenshot: save it as screenshot.png in the repo root and uncomment the line below -->
-<!-- ![CampusFlow dashboard](screenshot.png) -->
+<p align="center">
+  <img src="ui.png" alt="CampusFlow App UI Overview" width="100%">
+</p>
+<CampusFlow dashboard
 
 ## Features
 
